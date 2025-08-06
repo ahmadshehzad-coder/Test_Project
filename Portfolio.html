@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Services</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Navigation -->
+<nav class="fixed w-full bg-[#173954] bg-opacity-90 backdrop-blur-sm z-50 shadow-sm">
+  <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+    <div class="text-2xl font-bold text-pink-500">Luxe</div>
+
+    <!-- Desktop Menu -->
+    <div class="hidden md:flex space-x-8">
+      <a href="/task2.html" class="nav-link text-pink-500 hover:text-pink-600 font-medium">Home</a>
+      <a href="/service.html" class="nav-link text-pink-500 hover:text-pink-600 font-medium">Service</a>
+      <a href="/Portfolio.html" class="nav-link text-pink-500 hover:text-pink-600 font-medium">Portfolio</a>
+      <a href="/Howweworks.html" class="nav-link text-pink-500 hover:text-pink-600 font-medium">How we works</a>
+    </div>
+
+    <!-- Mobile Menu Button -->
+    <button id="menu-toggle" class="md:hidden text-pink-500 focus:outline-none">
+      <i class="fas fa-bars text-xl"></i>
+    </button>
+  </div>
+
+  <!-- Mobile Menu Items -->
+  <div id="mobile-menu" class="hidden md:hidden px-4 pb-4 space-y-2">
+    <a href="/index.html" class="block text-pink-500 hover:text-pink-600 font-medium">Home</a>
+    <a href="/service.html" class="block text-pink-500 hover:text-pink-600 font-medium">Service</a>
+    <a href="/Portfolio.html" class="block text-pink-500 hover:text-pink-600 font-medium">Portfolio</a>
+    <a href="/Howweworks.html" class="block text-pink-500 hover:text-pink-600 font-medium">How we works</a>
+  </div>
+</nav>
+
+   <!-- Hero Section -->
+<section class="text-center py-20 bg-white">
+  <div class="max-w-3xl mx-auto px-4">
+    <!-- Profile Image -->
+    <div class="mx-auto w-40 h-40 rounded-full overflow-hidden border-4 border-pink-600 shadow-lg mb-6">
+      <img src="/images/8.png" alt="Ahmad Shehzad" class="w-full h-full object-cover">
+    </div>
+
+    <!-- Title & Description -->
+    <h2 class="text-4xl font-bold mb-2 text-gray-800">Hi, I'm Ahmad Shehzad</h2>
+    <p class="text-lg text-gray-600 mb-6">Web Developer | WordPress Expert | UI Designer</p>
+
+    <!-- Call to Action -->
+    <a href="#contact" class="inline-block px-8 py-3 bg-pink-600 text-white font-medium rounded-full shadow hover:bg-pink-700 transition duration-300">
+      Hire Me
+    </a>
+  </div>
+</section>
+
+
+  <!-- About Me -->
+  <section id="about" class="max-w-5xl mx-auto px-6 py-16">
+    <h3 class="text-3xl font-semibold mb-6 text-center">About Me</h3>
+    <p class="text-gray-700 text-center max-w-2xl mx-auto">
+      I'm a passionate web developer and WordPress designer from Pakistan. I specialize in building responsive, clean websites using HTML, CSS, JavaScript, PHP, Bootstrap, and Tailwind CSS. I also create modern WordPress sites for businesses in KSA and Dubai.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="bg-pink-100 py-16">
+    <div class="max-w-5xl mx-auto px-6">
+      <h3 class="text-3xl font-semibold text-center mb-10">Skills</h3>
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 text-center">
+        <div class="bg-gray-100 p-4 rounded shadow">HTML</div>
+        <div class="bg-gray-100 p-4 rounded shadow">CSS</div>
+        <div class="bg-gray-100 p-4 rounded shadow">Bootstrap</div>
+        <div class="bg-gray-100 p-4 rounded shadow">Tailwind CSS</div>
+        <div class="bg-gray-100 p-4 rounded shadow">JavaScript</div>
+        <div class="bg-gray-100 p-4 rounded shadow">PHP</div>
+        <div class="bg-gray-100 p-4 rounded shadow">WordPress</div>
+        <div class="bg-gray-100 p-4 rounded shadow">MySQL</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-16">
+    <div class="max-w-5xl mx-auto px-6">
+      <h3 class="text-3xl font-semibold text-center mb-10">Projects</h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Project 1 -->
+        <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+          <img src="/images/7.png" alt="Project 1" class="rounded mb-4 w-full h-48 object-cover">
+          <h4 class="text-xl font-semibold mb-2">Online Store - Dubai</h4>
+          <p class="text-gray-600 text-sm">A clean and responsive Shopify e-commerce website for a fashion brand.</p>
+        </div>
+        <!-- Project 2 -->
+        <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+          <img src="/images/6.png" alt="Project 2" class="rounded mb-4 w-full h-48 object-cover">
+          <h4 class="text-xl font-semibold mb-2">School Management System</h4>
+          <p class="text-gray-600 text-sm">A complete PHP-based school management system with admin panel.</p>
+        </div>
+        <!-- Add more projects as needed -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="bg-white py-16">
+    <div class="max-w-xl mx-auto px-6 text-center">
+      <h3 class="text-3xl font-semibold mb-6">Get In Touch</h3>
+      <p class="text-gray-600 mb-6">Feel free to reach out if you're looking for a developer or want to collaborate on a project.</p>
+      <a href="mailto:your-email@example.com" class="inline-block px-6 py-3 bg-pink-600 text-white rounded-full hover:bg-indigo-700 transition">Email Me</a>
+    </div>
+  </section>
+  
+  <!-- Footer -->
+  <footer class="bg-[#173954] text-gray-300 py-12">
+    <div class="container mx-auto px-4">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <div class="mb-6 md:mb-0">
+          <div class="text-2xl font-bold text-pink-500 mb-2">Luxe</div>
+          <p class="max-w-md">Creating exceptional digital experiences that transform businesses and delight users.</p>
+        </div>
+        <div class="flex space-x-6">
+          <a href="#" class="text-pink-500 hover:text-white transition">
+            <i class="fab fa-facebook-f text-xl"></i>
+          </a>
+          <a href="#" class="text-pink-500 hover:text-white transition">
+            <i class="fab fa-twitter text-xl"></i>
+          </a>
+          <a href="#" class="text-pink-500 hover:text-white transition">
+            <i class="fab fa-instagram text-xl"></i>
+          </a>
+          <a href="#" class="text-pink-500 hover:text-white transition">
+            <i class="fab fa-linkedin-in text-xl"></i>
+          </a>
+        </div>
+      </div>
+      <div class="border-t border-gray-700 mt-8 pt-8 text-center text-sm">
+        <p>&copy; 2023 Luxe. All rights reserved. Designed with <i class="fas fa-heart text-pink-500"></i></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Font Awesome CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <!-- Script for Toggle -->
+<script>
+  const toggleBtn = document.getElementById("menu-toggle");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  toggleBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+</script>
+</body>
+</html>

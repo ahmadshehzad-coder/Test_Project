@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxe - Creative Digital Products</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    .service-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    }
+    .hero-section {
+      background: white;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-section::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: radial-gradient(circle at 20% 30%, rgba(194, 168, 120, 0.1) 0%, transparent 40%),
+                  radial-gradient(circle at 80% 70%, rgba(194, 168, 120, 0.1) 0%, transparent 40%);
+      pointer-events: none;
+    }
+    .satisfaction-box {
+      background: linear-gradient(135deg, #c2a878 0%, #d4b87a 100%);
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    }
+    .nav-link {
+      position: relative;
+      padding-bottom: 5px;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: #c2a878;
+      transition: width 0.3s ease;
+    }
+    .nav-link:hover::after {
+      width: 100%;
+    }
+    .animate-float {
+      animation: float 6s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="font-poppins bg-gray-50">
+
+
+  <!-- Navigation -->
+<nav class="fixed w-full bg-[#173954] bg-opacity-90 backdrop-blur-sm z-50 shadow-sm">
+  <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+    <div class="text-2xl font-bold text-pink-500">Luxe</div>
+
+    <!-- Desktop Menu -->
+    <div class="hidden md:flex space-x-8">
+      <a href="#" class="nav-link text-pink-500 hover:text-pink-600 font-medium">Home</a>
+      <a href="/service.html" class="nav-link text-pink-500 hover:text-pink-600 font-medium">Service</a>
+      <a href="/Portfolio.html" class="nav-link text-pink-500 hover:text-pink-600 font-medium">Portfolio</a>
+      <a href="/Howweworks.html" class="nav-link text-pink-500 hover:text-pink-600 font-medium">How we works</a>
+    </div>
+
+    <!-- Mobile Menu Button -->
+    <button id="menu-toggle" class="md:hidden text-pink-500 focus:outline-none">
+      <i class="fas fa-bars text-xl"></i>
+    </button>
+  </div>
+
+  <!-- Mobile Menu Items -->
+  <div id="mobile-menu" class="hidden md:hidden px-4 pb-4 space-y-2">
+    <a href="#" class="block text-pink-500 hover:text-pink-600 font-medium">Home</a>
+    <a href="/service.html" class="block text-pink-500 hover:text-pink-600 font-medium">Service</a>
+    <a href="/Portfolio.html" class="block text-pink-500 hover:text-pink-600 font-medium">Portfolio</a>
+    <a href="/Howweworks.html" class="block text-pink-500 hover:text-pink-600 font-medium">How we works</a>
+  </div>
+</nav>
+
+
+
+
+  <!-- Hero Section -->
+  <section class="hero-section bg-white pt-32 pb-20 ">
+    <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+      <div class="md:w-1/2 mb-12 md:mb-0">
+        <h3 class="text-lg md:text-xl font-medium text-pink-500 mb-4 animate-fade-in">Hi, there!</h3>
+        <h1 class="text-4xl md:text-6xl font-playfair font-bold mb-6 leading-tight text-pink-500">
+          LUKE <span class="text-black"> IS HERE TO BE YOUR ASSISTANCE</span>
+        </h1>
+        <p class="text-xl text-black mb-8 max-w-lg ">
+          I am here ready to help you in making creative digital products
+        </p>
+        <div class="flex space-x-4">
+          <button class="bg-pink-500 hover:bg-pink-600 text-white font-semibold py-3 px-6 rounded-lg transition duration-300 transform hover:scale-105">
+            Get Started
+          </button>
+          <button class="border-2 border-pink-500 text-pink-500 hover:bg-pink-500 hover:text-white font-semibold py-3 px-6 rounded-lg transition duration-300">
+            View Portfolio
+          </button>
+        </div>
+      </div>
+      <div class="md:w-1/2 flex justify-center animate-float">
+        <div class="relative">
+          <img src="/images/1.avif" alt="">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="py-20 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-16">
+        <h3 class="text-sm uppercase tracking-widest text-pink-500 mb-2">LIFES DISCUSS</h3>
+        <h2 class="text-3xl md:text-4xl font-playfair font-bold text-pink-500">OUR SERVICE</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <!-- Branding Service -->
+        <div class="service-card bg-white rounded-xl p-8 border border-gray-100 shadow-sm">
+          <div class="w-16 h-16 bg-pink-100 rounded-full flex items-center justify-center mb-6">
+            <i class="fas fa-bullhorn text-2xl text-pink-500"></i>
+          </div>
+          <h3 class="text-xl font-bold text-pink-500 mb-4">Branding</h3>
+          <p class="text-gray-600 mb-4">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+          <a href="#" class="text-pink-500 font-semibold flex items-center">
+            Learn More <i class="fas fa-arrow-right ml-2 text-sm"></i>
+          </a>
+        </div>
+
+        <!-- UI/UX Service -->
+        <div class="service-card bg-white rounded-xl p-8 border border-gray-100 shadow-sm">
+          <div class="w-16 h-16 bg-pink-100 rounded-full flex items-center justify-center mb-6">
+            <i class="fas fa-object-group text-2xl text-pink-500"></i>
+          </div>
+          <h3 class="text-xl font-bold text-pink-500 mb-4">UI/UX</h3>
+          <p class="text-gray-600 mb-4">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+          <a href="#" class="text-pink-500 font-semibold flex items-center">
+            Learn More <i class="fas fa-arrow-right ml-2 text-sm"></i>
+          </a>
+        </div>
+
+        <!-- Product Design Service -->
+        <div class="service-card bg-white rounded-xl p-8 border border-gray-100 shadow-sm">
+          <div class="w-16 h-16 bg-pink-100 rounded-full flex items-center justify-center mb-6">
+            <i class="fas fa-pencil-ruler text-2xl text-pink-500"></i>
+          </div>
+          <h3 class="text-xl font-bold text-pink-500 mb-4">Product Design</h3>
+          <p class="text-gray-600 mb-4">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+          <a href="#" class="text-pink-500 font-semibold flex items-center">
+            Learn More <i class="fas fa-arrow-right ml-2 text-sm"></i>
+          </a>
+        </div>
+
+        <!-- Satisfaction Rating -->
+        <div class="satisfaction-box rounded-xl p-8 flex flex-col items-center justify-center text-white">
+          <div class="text-5xl font-bold mb-2">4.8</div>
+          <div class="text-xl font-medium mb-4">Satisfaction</div>
+          <div class="flex mb-4">
+            <i class="fas fa-star text-pink-500"></i>
+            <i class="fas fa-star text-pink-500"></i>
+            <i class="fas fa-star text-pink-500"></i>
+            <i class="fas fa-star text-pink-500"></i>
+            <i class="fas fa-star-half-alt text-pink-500"></i>
+          </div>
+          <p class="text-center text-white">
+            Based on 250+ customer reviews
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+     <!-- Testimonials Section -->
+<section class="bg-gray-50 py-20">
+  <div class="container mx-auto px-4">
+    <div class="text-center mb-12">
+      <h3 class="text-sm uppercase tracking-widest text-pink-500 mb-2">Happy Clients</h3>
+      <h2 class="text-3xl md:text-4xl font-playfair font-bold text-pink-500">Testimonials</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="bg-white p-6 rounded-xl shadow text-center">
+        <p class="text-gray-600 mb-4">"Amazing work! Luxe helped us redesign our brand and it’s never looked better."</p>
+        <div class="font-bold text-pink-500">Sarah M.</div>
+        <div class="text-sm text-gray-400">CEO, Startup Inc.</div>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow text-center">
+        <p class="text-gray-600 mb-4">"Professional, creative and always on time. Highly recommended!"</p>
+        <div class="font-bold text-pink-500">David K.</div>
+        <div class="text-sm text-gray-400">Product Manager</div>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow text-center">
+        <p class="text-gray-600 mb-4">"Fantastic team to work with. They turned our idea into reality beautifully."</p>
+        <div class="font-bold text-pink-500">Amira A.</div>
+        <div class="text-sm text-gray-400">Marketing Director</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Contact Form Section -->
+<section class="py-20 bg-white">
+  <div class="container mx-auto px-4">
+    <div class="text-center mb-12">
+      <h3 class="text-sm uppercase tracking-widest text-pink-500 mb-2">Get in Touch</h3>
+      <h2 class="text-3xl md:text-4xl font-playfair font-bold text-pink-500">Contact Us</h2>
+    </div>
+    <form class="max-w-3xl mx-auto bg-gray-50 p-8 rounded-xl shadow space-y-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <input type="text" placeholder="Your Name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-500">
+        <input type="email" placeholder="Your Email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-500">
+      </div>
+      <input type="text" placeholder="Subject" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-500">
+      <textarea rows="5" placeholder="Your Message" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-500"></textarea>
+      <div class="text-center">
+        <button type="submit" class="bg-pink-500 hover:bg-pink-600 text-white font-semibold py-3 px-8 rounded-lg transition duration-300">
+          Send Message
+        </button>
+      </div>
+    </form>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer class="bg-[#173954] text-gray-300 py-12">
+    <div class="container mx-auto px-4">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <div class="mb-6 md:mb-0">
+          <div class="text-2xl font-bold text-pink-500 mb-2">Luxe</div>
+          <p class="max-w-md">Creating exceptional digital experiences that transform businesses and delight users.</p>
+        </div>
+        <div class="flex space-x-6">
+          <a href="#" class="text-pink-500 hover:text-white transition">
+            <i class="fab fa-facebook-f text-xl"></i>
+          </a>
+          <a href="#" class="text-pink-500 hover:text-white transition">
+            <i class="fab fa-twitter text-xl"></i>
+          </a>
+          <a href="#" class="text-pink-500 hover:text-white transition">
+            <i class="fab fa-instagram text-xl"></i>
+          </a>
+          <a href="#" class="text-pink-500 hover:text-white transition">
+            <i class="fab fa-linkedin-in text-xl"></i>
+          </a>
+        </div>
+      </div>
+      <div class="border-t border-gray-700 mt-8 pt-8 text-center text-sm">
+        <p>&copy; 2023 Luxe. All rights reserved. Designed with <i class="fas fa-heart text-pink-500"></i></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" class="fixed bottom-6 right-6 bg-pink-500 text-white p-3 rounded-full shadow-lg opacity-0 transition-opacity duration-300">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+
+
+
+
+  <!-- Script for Toggle -->
+<script>
+  const toggleBtn = document.getElementById("menu-toggle");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  toggleBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+</script>
+</body>
+</html>

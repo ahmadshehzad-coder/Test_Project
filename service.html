@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Services</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+   <!-- Navigation -->
+<nav class="fixed w-full bg-[#173954] bg-opacity-90 backdrop-blur-sm z-50 shadow-sm">
+  <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+    <div class="text-2xl font-bold text-pink-500">Luxe</div>
+
+    <!-- Desktop Menu -->
+    <div class="hidden md:flex space-x-8">
+      <a href="/index.html" class="nav-link text-pink-500 hover:text-pink-600 font-medium">Home</a>
+      <a href="/service.html" class="nav-link text-pink-500 hover:text-pink-600 font-medium">Service</a>
+      <a href="/Portfolio.html" class="nav-link text-pink-500 hover:text-pink-600 font-medium">Portfolio</a>
+      <a href="/Howweworks.html" class="nav-link text-pink-500 hover:text-pink-600 font-medium">How we works</a>
+    </div>
+
+    <!-- Mobile Menu Button -->
+    <button id="menu-toggle" class="md:hidden text-pink-500 focus:outline-none">
+      <i class="fas fa-bars text-xl"></i>
+    </button>
+  </div>
+
+  <!-- Mobile Menu Items -->
+  <div id="mobile-menu" class="hidden md:hidden px-4 pb-4 space-y-2">
+    <a href="#" class="block text-pink-500 hover:text-pink-600 font-medium">Home</a>
+    <a href="/service.html" class="block text-pink-500 hover:text-pink-600 font-medium">Service</a>
+    <a href="/Portfolio.html" class="block text-pink-500 hover:text-pink-600 font-medium">Portfolio</a>
+    <a href="/Howweworks.html" class="block text-pink-500 hover:text-pink-600 font-medium">How we works</a>
+  </div>
+</nav>
+
+  <!-- Hero Section -->
+  <section class="text-center py-16 bg-white pt-32">
+    <h2 class="text-4xl font-bold mb-4 text-pink-500">What We Offer</h2>
+    <p class="text-gray-600 max-w-2xl mx-auto">
+      We provide top-notch digital services to help your business grow online. Explore our offerings below.
+    </p>
+  </section>
+
+  <!-- Services Grid -->
+  <section class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+    <!-- Service Card 1 -->
+    <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition">
+      <div class="text-4xl text-pink-500 mb-4">
+        <i class="fas fa-laptop-code"></i>
+      </div>
+      <h3 class="text-xl font-semibold mb-2">Web Development</h3>
+      <p class="text-gray-600">
+        We build responsive, user-friendly websites tailored to your business goals.
+      </p>
+    </div>
+
+    <!-- Service Card 2 -->
+    <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition">
+      <div class="text-4xl text-pink-500 mb-4">
+        <i class="fas fa-mobile-alt"></i>
+      </div>
+      <h3 class="text-xl font-semibold mb-2">Mobile App Development</h3>
+      <p class="text-gray-600">
+        Native and cross-platform mobile apps with smooth performance and great design.
+      </p>
+    </div>
+
+    <!-- Service Card 3 -->
+    <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition">
+      <div class="text-4xl text-pink-500 mb-4">
+        <i class="fas fa-search-dollar"></i>
+      </div>
+      <h3 class="text-xl font-semibold mb-2">SEO Optimization</h3>
+      <p class="text-gray-600">
+        Improve your visibility on Google with our proven SEO techniques.
+      </p>
+    </div>
+
+    <!-- Add more cards if needed -->
+  </section>
+
+  
+  <!-- Footer -->
+  <footer class="bg-[#173954] text-gray-300 py-12">
+    <div class="container mx-auto px-4">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <div class="mb-6 md:mb-0">
+          <div class="text-2xl font-bold text-pink-500 mb-2">Luxe</div>
+          <p class="max-w-md">Creating exceptional digital experiences that transform businesses and delight users.</p>
+        </div>
+        <div class="flex space-x-6">
+          <a href="#" class="text-pink-500 hover:text-white transition">
+            <i class="fab fa-facebook-f text-xl"></i>
+          </a>
+          <a href="#" class="text-pink-500 hover:text-white transition">
+            <i class="fab fa-twitter text-xl"></i>
+          </a>
+          <a href="#" class="text-pink-500 hover:text-white transition">
+            <i class="fab fa-instagram text-xl"></i>
+          </a>
+          <a href="#" class="text-pink-500 hover:text-white transition">
+            <i class="fab fa-linkedin-in text-xl"></i>
+          </a>
+        </div>
+      </div>
+      <div class="border-t border-gray-700 mt-8 pt-8 text-center text-sm">
+        <p>&copy; 2023 Luxe. All rights reserved. Designed with <i class="fas fa-heart text-pink-500"></i></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Font Awesome CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <!-- Script for Toggle -->
+<script>
+  const toggleBtn = document.getElementById("menu-toggle");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  toggleBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+</script>
+</body>
+</html>
